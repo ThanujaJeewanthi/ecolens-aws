@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import './App.css'; // Keep standard CSS for now
 
-// 👇 REPLACE THIS WITH YOUR ACTUAL API GATEWAY URL! 👇
+
 const API_ENDPOINT = 'https://jjhk6ajj52.execute-api.us-east-1.amazonaws.com/Prod/hello/'; 
 
 function App() {
